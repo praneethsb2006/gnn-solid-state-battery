@@ -1,0 +1,10 @@
+- [x] **Backend Configuration**
+  - [x] Install FastAPI and Uvicorn.
+  - [x] Create `api.py` with `/api/structure` parsing endpoint for 3D Viewer.
+  - [x] Implement `/api/predict` utilizing the Two-Stage CHGNet pipeline.
+- [x] **Frontend Configuration**
+  - [x] Create `.env.local` in `d:\GNN\frontend` pointing to `localhost:8000`.
+- [x] **Execution & Verification**
+  - [x] Start the FastAPI server.
+  - [x] Start the Vite frontend server.
+  - [x] Verify endpoints with an end-to-end browser test.
